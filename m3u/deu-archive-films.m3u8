@@ -1,6 +1,4 @@
 ﻿#EXTM3U
-#EXTINF:-1 group-title="Feature films unsorted" tvg-id="metropolis-lang" tvg-name="Metropolis (1927)" tvg-logo="https://archive.org/download/metropolis-lang/format=Thumbnail" tvg-language="deu",Metropolis (1927)
-https://archive.org/download/metropolis-lang/format=h.264
 #EXTINF:-1 group-title="Feature films unsorted" tvg-id="life-of-marionettes-bergman" tvg-name="From the Life of the Marionettes (1980)" tvg-logo="https://archive.org/download/life-of-marionettes-bergman/format=Thumbnail" tvg-language="deu",From the Life of the Marionettes (1980)
 https://archive.org/download/life-of-marionettes-bergman/format=h.264
 #EXTINF:-1 group-title="Feature films unsorted" tvg-id="moloch-1999" tvg-name="Moloch (1999)" tvg-logo="https://archive.org/download/moloch-1999/format=Thumbnail" tvg-language="deu",Moloch (1999)
@@ -145,8 +143,6 @@ https://archive.org/download/blind-husbands-1919/format=h.264
 https://archive.org/download/hamlet-the-drama-of-vengeance-1921/format=h.264
 #EXTINF:-1 group-title="Comedy Films" tvg-id="beichte-einer-liebestollen-sabena-hay-country-swingers" tvg-name="Beichte Einer Liebestollen‚ Sabena‚ Hay Country Swingers )" tvg-logo="https://archive.org/download/beichte-einer-liebestollen-sabena-hay-country-swingers/format=Thumbnail" tvg-language="deu",Beichte Einer Liebestollen‚ Sabena‚ Hay Country Swingers) (1971)
 https://archive.org/download/beichte-einer-liebestollen-sabena-hay-country-swingers/format=h.264
-#EXTINF:-1 group-title="Silent films" tvg-id="metropolis-1927-bdrip-1080p-x-265-dts-hd-ma-5.1-d-0ct-0r-lew-sev" tvg-name="Metropolis (1927)" tvg-logo="https://archive.org/download/metropolis-1927-bdrip-1080p-x-265-dts-hd-ma-5.1-d-0ct-0r-lew-sev/format=Thumbnail" tvg-language="deu",Metropolis (1927)
-https://archive.org/download/metropolis-1927-bdrip-1080p-x-265-dts-hd-ma-5.1-d-0ct-0r-lew-sev/format=h.264
 #EXTINF:-1 group-title="Silent films" tvg-id="the-golem-how-he-came-into-the-world-1920" tvg-name="The Golem꞉ How He Came Into The World (1920)" tvg-logo="https://archive.org/download/the-golem-how-he-came-into-the-world-1920/format=Thumbnail" tvg-language="deu",The Golem꞉ How He Came Into The World (1920)
 https://archive.org/download/the-golem-how-he-came-into-the-world-1920/format=h.264
 #EXTINF:-1 group-title="Silent films" tvg-id="faust-1926_202505" tvg-name="Faust (1926)" tvg-logo="https://archive.org/download/faust-1926_202505/format=Thumbnail" tvg-language="deu",Faust (1926)
