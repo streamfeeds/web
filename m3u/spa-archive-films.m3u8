@@ -1,4 +1,10 @@
 ﻿#EXTM3U
+#EXTINF:-1 group-title="Feature films unsorted" tvg-id="fuego-gris-1994" tvg-name="Fuego Gris (1994)" tvg-logo="https://archive.org/download/fuego-gris-1994/format=Thumbnail" tvg-language="spa",Fuego Gris (1994)
+https://archive.org/download/fuego-gris-1994/format=h.264
+#EXTINF:-1 group-title="Feature films unsorted" tvg-id="nazareno-cruz-y-el-lobo-1975_202612" tvg-name="Nazareno Cruz Y El Lobo ( 1975)" tvg-logo="https://archive.org/download/nazareno-cruz-y-el-lobo-1975_202612/format=Thumbnail" tvg-language="spa",Nazareno Cruz Y El Lobo (1975)
+https://archive.org/download/nazareno-cruz-y-el-lobo-1975_202612/format=h.264
+#EXTINF:-1 group-title="Feature films unsorted" tvg-id="los-siete-locos-1973_202612" tvg-name="Los Siete Locos (1973)" tvg-logo="https://archive.org/download/los-siete-locos-1973_202612/format=Thumbnail" tvg-language="spa",Los Siete Locos (1973)
+https://archive.org/download/los-siete-locos-1973_202612/format=h.264
 #EXTINF:-1 group-title="Feature films unsorted" tvg-id="la-maestra-enamorada-1961" tvg-name="La Maestra Enamorada (1961)" tvg-logo="https://archive.org/download/la-maestra-enamorada-1961/format=Thumbnail" tvg-language="spa",La Maestra Enamorada (1961)
 https://archive.org/download/la-maestra-enamorada-1961/format=h.264
 #EXTINF:-1 group-title="Feature films unsorted" tvg-id="campo-arado-1959" tvg-name="Campo Arado (1959)" tvg-logo="https://archive.org/download/campo-arado-1959/format=Thumbnail" tvg-language="spa",Campo Arado (1959)
