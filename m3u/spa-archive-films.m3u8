@@ -1,4 +1,6 @@
 ﻿#EXTM3U
+#EXTINF:-1 group-title="Feature films unsorted" tvg-id="en-la-tierra-del-guaran-1934" tvg-name="En La Tierra Del Guaran (1934)" tvg-logo="https://archive.org/download/en-la-tierra-del-guaran-1934/format=Thumbnail" tvg-language="spa",En La Tierra Del Guaran (1934)
+https://archive.org/download/en-la-tierra-del-guaran-1934/format=h.264
 #EXTINF:-1 group-title="Feature films unsorted" tvg-id="fuego-gris-1994" tvg-name="Fuego Gris (1994)" tvg-logo="https://archive.org/download/fuego-gris-1994/format=Thumbnail" tvg-language="spa",Fuego Gris (1994)
 https://archive.org/download/fuego-gris-1994/format=h.264
 #EXTINF:-1 group-title="Feature films unsorted" tvg-id="nazareno-cruz-y-el-lobo-1975_202612" tvg-name="Nazareno Cruz Y El Lobo ( 1975)" tvg-logo="https://archive.org/download/nazareno-cruz-y-el-lobo-1975_202612/format=Thumbnail" tvg-language="spa",Nazareno Cruz Y El Lobo (1975)
