@@ -8195,10 +8195,10 @@ https://archive.org/download/Samantha_Fox_True_Devotion/format=h.264
 https://archive.org/download/Enya-On_My_Way_Home_dvd-2nafish/format=h.264
 #EXTINF:-1 group-title="Musicvideobin" tvg-id="Samantha_Fox_Nothings_Gonna_Stop_Me_Now" tvg-logo="https://archive.org/download/Samantha_Fox_Nothings_Gonna_Stop_Me_Now/format=Thumbnail",Samantha Fox Nothing's Gonna Stop Me Now
 https://archive.org/download/Samantha_Fox_Nothings_Gonna_Stop_Me_Now/format=h.264
-#EXTINF:-1 group-title="Musicvideobin" tvg-id="Enya_Orinoco_Flow_Sail_Away_svcd" tvg-logo="https://archive.org/download/Enya_Orinoco_Flow_Sail_Away_svcd/format=Thumbnail",Enya Orinoco Flow Sail Away (svcd)
-https://archive.org/download/Enya_Orinoco_Flow_Sail_Away_svcd/format=h.264
 #EXTINF:-1 group-title="Musicvideobin" tvg-id="Samantha_Fox_I_Surrender" tvg-logo="https://archive.org/download/Samantha_Fox_I_Surrender/format=Thumbnail",Samantha Fox I Surrender
 https://archive.org/download/Samantha_Fox_I_Surrender/format=h.264
+#EXTINF:-1 group-title="Musicvideobin" tvg-id="Enya_Orinoco_Flow_Sail_Away_svcd" tvg-logo="https://archive.org/download/Enya_Orinoco_Flow_Sail_Away_svcd/format=Thumbnail",Enya Orinoco Flow Sail Away (svcd)
+https://archive.org/download/Enya_Orinoco_Flow_Sail_Away_svcd/format=h.264
 #EXTINF:-1 group-title="Musicvideobin" tvg-id="Enya_Its_In_The_Rain_WMA_2006" tvg-logo="https://archive.org/download/Enya_Its_In_The_Rain_WMA_2006/format=Thumbnail",Enya It's In The Rain (WMA 2006)
 https://archive.org/download/Enya_Its_In_The_Rain_WMA_2006/format=h.264
 #EXTINF:-1 group-title="Musicvideobin" tvg-id="Samantha_Fox_I_Promise_You" tvg-logo="https://archive.org/download/Samantha_Fox_I_Promise_You/format=Thumbnail",Samantha Fox I Promise You
@@ -13223,8 +13223,6 @@ https://archive.org/download/LAVERN_BAKER_Love_Me_Right_In_The_Morning_1954/form
 https://archive.org/download/LAURYN_HILL_Everything_Is_Everything_1999/format=h.264
 #EXTINF:-1 group-title="Musicvideobin" tvg-id="LAURA_MARLING_Cross_Your_FingersCrawled_Out_of_the_Sea_2008" tvg-logo="https://archive.org/download/LAURA_MARLING_Cross_Your_FingersCrawled_Out_of_the_Sea_2008/format=Thumbnail",LAURA MARLING Cross Your FingersCrawled Out of the Sea (2008)
 https://archive.org/download/LAURA_MARLING_Cross_Your_FingersCrawled_Out_of_the_Sea_2008/format=h.264
-#EXTINF:-1 group-title="Musicvideobin" tvg-id="LANA_DEL_REY_Blue_Jeans_Official_Video_2012" tvg-logo="https://archive.org/download/LANA_DEL_REY_Blue_Jeans_Official_Video_2012/format=Thumbnail",LANA DEL REY Blue Jeans (Official Video) (2012)
-https://archive.org/download/LANA_DEL_REY_Blue_Jeans_Official_Video_2012/format=h.264
 #EXTINF:-1 group-title="Musicvideobin" tvg-id="LANA_DEL_REY_Born_To_Die_Kris_Di_Angelis_Remix_2012" tvg-logo="https://archive.org/download/LANA_DEL_REY_Born_To_Die_Kris_Di_Angelis_Remix_2012/format=Thumbnail",LANA DEL REY Born To Die (Kris Di Angelis Remix) (2012)
 https://archive.org/download/LANA_DEL_REY_Born_To_Die_Kris_Di_Angelis_Remix_2012/format=h.264
 #EXTINF:-1 group-title="Musicvideobin" tvg-id="LAMB_OF_GOD_Set_to_fail_2009" tvg-logo="https://archive.org/download/LAMB_OF_GOD_Set_to_fail_2009/format=Thumbnail",LAMB OF GOD Set to fail (2009)
